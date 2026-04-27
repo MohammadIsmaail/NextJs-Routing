@@ -17,7 +17,7 @@ const ABOUT = () => {
     console.log(query.get("name"),query.get("age"),"########################");
   return (
     <div>
-      This is the ABOUT page. Captial Wala
+      This is the ABOUT page. Captial Wala hai
         <button onClick={handleClick} className='bg-blue-500 text-white px-4 py-2 rounded'>Go to Home</button>
       <Link href="/about">Go to about page</Link>
         <h1>Current Path: {path}</h1>
